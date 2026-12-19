@@ -1,6 +1,6 @@
 ---
 title: Introduction
-date: 20-12-2026 00:00 +0700
+date: 2026-12-20 00:00 +0700
 author: 01
 categories: [others]
 tags: []
