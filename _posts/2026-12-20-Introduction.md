@@ -1,7 +1,7 @@
 ---
 title: Introduction
 date: 2026-12-20 00:00 +0700
-author: 01
+author: off5e7
 categories: [others]
 tags: []
 description: A short-ish introduction.
